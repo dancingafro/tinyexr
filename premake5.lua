@@ -15,7 +15,6 @@ function UseTinyEXR()
 end
 
 project "miniz"
-    location("%{wks.location}/bin-int/projects/%{prj.name}")
     kind "StaticLib"
     language "C"
     staticruntime "on"
