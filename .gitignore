@@ -60,3 +60,8 @@ resume.md
 
 # Optional local-only BinomialLLC checkout for `make basis-validate` (not a submodule)
 /deps/basis_universal/
+
+# premake-generated Visual Studio projects
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
